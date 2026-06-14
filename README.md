@@ -1,2 +1,1 @@
-# Midford
-Investment
+.main
